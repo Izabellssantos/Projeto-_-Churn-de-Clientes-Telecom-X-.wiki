@@ -3,7 +3,7 @@
 1. Introdução
 O objetivo desta análise é compreender os fatores que influenciam a evasão de clientes (churn) em uma empresa de serviços. A evasão impacta diretamente na receita e crescimento do negócio. Entender os motivos e perfis de clientes que cancelam ajuda a criar estratégias eficazes de retenção.
 
-df_expanded.head()
+`df_expanded.head()`
 
 
 2. Limpeza e Tratamento de Dados
@@ -12,10 +12,11 @@ Conversão de tipos, especialmente Charges.Total para float.
 Padronização de variáveis categóricas.
 Tratamento dos dados faltantes em colunas como MultipleLines.
 keyboard_arrow_down
+
 3. Análise Exploratória de Dados
 Distribuição da Evasão (Churn)
 Visualizamos a proporção de clientes que permaneceram e os que cancelaram.
-
+``
 churn_counts = df_expanded['Churn'].value_counts()
 colors = ['#4CAF50', '#F44336']
 labels = ['Permaneceu (0)', 'Cancelou (1)']
@@ -25,7 +26,7 @@ plt.pie(churn_counts, labels=labels, autopct='%1.1f%%', startangle=90, color
 plt.title('Distribuição de Clientes por Status de Churn')
 plt.show()
 
-Clique duas vezes (ou pressione "Enter") para editar
+
 
 keyboard_arrow_down
 Taxa de Churn por Variáveis Categóricas
