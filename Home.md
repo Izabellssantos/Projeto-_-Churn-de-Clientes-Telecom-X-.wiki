@@ -16,8 +16,7 @@ keyboard_arrow_down
 3. Análise Exploratória de Dados
 Distribuição da Evasão (Churn)
 Visualizamos a proporção de clientes que permaneceram e os que cancelaram.
-``
-churn_counts = df_expanded['Churn'].value_counts()
+`churn_counts = df_expanded['Churn'].value_counts()
 colors = ['#4CAF50', '#F44336']
 labels = ['Permaneceu (0)', 'Cancelou (1)']
 
@@ -25,6 +24,7 @@ plt.figure(figsize=(6,6))
 plt.pie(churn_counts, labels=labels, autopct='%1.1f%%', startangle=90, colors=colors)
 plt.title('Distribuição de Clientes por Status de Churn')
 plt.show()
+`
 
 
 
@@ -32,7 +32,7 @@ keyboard_arrow_down
 Taxa de Churn por Variáveis Categóricas
 Analisamos a taxa de evasão por gênero, tipo de contrato e método de pagamento.
 
-categorical_vars = ['gender', 'Contract', 'PaymentMethod']
+`categorical_vars = ['gender', 'Contract', 'PaymentMethod']
 
 plt.figure(figsize=(8, 6 * len(categorical_vars)))
 
@@ -58,7 +58,7 @@ for i, col in enumerate(categorical_vars, 1):
     plt.xticks(rotation=25)
 
 plt.tight_layout()
-plt.show()
+plt.show()`
 
 
 keyboard_arrow_down
